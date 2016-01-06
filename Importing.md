@@ -1,1 +1,1 @@
-At first, we need to import all postions AND all companies. This are multiple workers that needs to being runned.
+At first, we need to import all postions AND all companies. This are multiple commands that needs to being runned (for importing positions and companies).
