@@ -1,0 +1,1 @@
+At first, we need to import all postions AND all companies. This are multiple workers that needs to being runned.
